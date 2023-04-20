@@ -13,12 +13,11 @@ To share the unlock of the Endernomicon entries you need to use the [Cooperative
 Edit the file [Enders Journey Modpack Folder]\config\cooperativeadvancements-common.toml
 Set the field **"enabled"** to **"true"**
 
-`
-
+```
 #Common Configuration
 [options]
 	# Enables the entire mod (defaults to true).  Useful option for modpack makers.
 	enabled = true
 	# Set to true to only share advancements between members of the same team.
 	per_team = false
-`
+```
