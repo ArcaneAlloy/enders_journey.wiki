@@ -28,4 +28,26 @@ Edit the file [Enders Journey Modpack Folder]\config\cooperativeadvancements-com
 Set the field **"enabled"** to **"true"**
 Set the field **"per_team"** to **"true"**
 
+```
+#Common Configuration
+[options]
+	# Enables the entire mod (defaults to true).  Useful option for modpack makers.
+	enabled = true
+	# Set to true to only share advancements between members of the same team.
+	per_team = false
+```
+
+Create Teams inside of the game
+```
+/team add Team1
+/team add Team2
+```
+
+Add players to a Team
+```
+/team join Team1 User1
+/team join Team1 User2
+/team join Team2 User3
+/team join Team2 User4
+```
 To obtain more information about how to create and add users to **Teams** follow this [link](https://minecraft.fandom.com/wiki/Commands/team).
