@@ -1,6 +1,6 @@
 # Share Endernomicon entries unlock with other players
 
-The system of unlocking entries in the Endernomicon book, is done through player achievements.
+The system of unlocking entries in the Endernomicon book, is done through player advancements.
 
 By default, achievements are not shared between players, so unlocking Endernomicon tickets will be different for each player, depending on what achievements they have unlocked.
 
