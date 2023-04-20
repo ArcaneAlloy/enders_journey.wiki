@@ -23,4 +23,9 @@ Set the field **"enabled"** to **"true"**
 ```
 ## Use the Team share advancement system
 The Cooperative Advancements mod allows us to share achievements to a certain group of users, called **Teams**.
-To know more information about how to create and add users to **Teams** follow this [link](https://minecraft.fandom.com/wiki/Commands/team).
+
+Edit the file [Enders Journey Modpack Folder]\config\cooperativeadvancements-common.toml
+Set the field **"enabled"** to **"true"**
+Set the field **"per_team"** to **"true"**
+
+To obtain more information about how to create and add users to **Teams** follow this [link](https://minecraft.fandom.com/wiki/Commands/team).
