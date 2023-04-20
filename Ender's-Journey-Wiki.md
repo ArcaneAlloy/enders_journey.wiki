@@ -21,3 +21,4 @@ Set the field **"enabled"** to **"true"**
 	# Set to true to only share advancements between members of the same team.
 	per_team = false
 ```
+## Use the Team share advancement system
