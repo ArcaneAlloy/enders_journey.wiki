@@ -7,3 +7,15 @@ By default, achievements are not shared between players, so unlocking Endernomic
 ![imagen](https://user-images.githubusercontent.com/110386565/233434013-da4710b0-1cd9-49e4-9192-2026fe89583b.png)
 
 To share the unlock of the Endernomicon entries you need to use the [Cooperative Advancements](https://www.curseforge.com/minecraft/mc-mods/cooperative-advancements) mod that is already installed in the Ender's Journey Modpack.
+
+## Turn on the share player advancements
+
+Edit the file [Enders Journey Modpack Folder]\config\cooperativeadvancements-common.toml
+Set the field **"enabled"** to **"true"**
+
+#Common Configuration
+[options]
+	# Enables the entire mod (defaults to true).  Useful option for modpack makers.
+	enabled = true
+	# Set to true to only share advancements between members of the same team.
+	per_team = false
